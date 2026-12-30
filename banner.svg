@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F1A"/>
+      <stop offset="55%" stop-color="#11172A"/>
+      <stop offset="100%" stop-color="#161436"/>
+    </linearGradient>
+    <radialGradient id="glowPurple" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 160) rotate(135) scale(360 220)">
+      <stop offset="0%" stop-color="#5C4BCB" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#5C4BCB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 260) rotate(25) scale(320 180)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="88" y1="242" x2="340" y2="242" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5C4BCB"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="850" y1="90" x2="850" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#dots)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#glowPurple)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#glowCyan)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="318.5" rx="17.25" stroke="#E2E8F0" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Left typography block -->
+  <g>
+    <rect x="88" y="66" width="196" height="28" rx="14" fill="#5C4BCB" fill-opacity="0.22" stroke="#818CF8" stroke-opacity="0.45"/>
+    <circle cx="106" cy="80" r="4" fill="#34D399"/>
+    <text x="120" y="84.5" fill="#C7D2FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2">MULTI-AGENT TOOLS</text>
+
+    <text x="88" y="156" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1">KoJun233</text>
+
+    <text x="88" y="198" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="400">Building developer workflows, agent visualizers &amp; Orca plugins.</text>
+
+    <rect x="88" y="236" width="260" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+    <text x="88" y="268" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">TypeScript  ·  AI Agents  ·  Orca Ecosystem  ·  Full-Stack</text>
+  </g>
+
+  <!-- Right decorative 3-level bot task graph motif -->
+  <g transform="translate(808, 48)">
+    <!-- Outer subtle card -->
+    <rect x="0" y="0" width="400" height="224" rx="14" fill="#0F172A" fill-opacity="0.72" stroke="#94A3B8" stroke-opacity="0.16"/>
+
+    <!-- Cross-bot collaboration arc -->
+    <path d="M 38 72 C 14 96, 14 148, 38 172" stroke="url(#arcGrad)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+    <circle cx="38" cy="72" r="3" fill="#8B5CF6"/>
+    <circle cx="38" cy="172" r="3" fill="#22D3EE"/>
+
+    <!-- Col 1: Bots -->
+    <rect x="44" y="48" width="84" height="46" rx="10" fill="#1E293B" stroke="#5C4BCB" stroke-width="1.5"/>
+    <circle cx="62" cy="71" r="6" fill="#5C4BCB"/>
+    <rect x="76" y="64" width="38" height="5" rx="2.5" fill="#E2E8F0"/>
+    <rect x="76" y="74" width="26" height="4" rx="2" fill="#64748B"/>
+
+    <rect x="44" y="148" width="84" height="46" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2"/>
+    <circle cx="62" cy="171" r="6" fill="#22D3EE"/>
+    <rect x="76" y="164" width="36" height="5" rx="2.5" fill="#CBD5E1"/>
+    <rect x="76" y="174" width="24" height="4" rx="2" fill="#64748B"/>
+
+    <!-- Edges Col 1 -> Col 2 -->
+    <path d="M 128 71 H 150 V 58 H 166" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.6" fill="none"/>
+    <path d="M 128 71 H 150 V 114 H 166" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.6" fill="none"/>
+    <path d="M 128 171 H 166" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="1.6" fill="none"/>
+
+    <!-- Col 2: Tasks -->
+    <rect x="166" y="38" width="102" height="40" rx="9" fill="#172033" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <circle cx="182" cy="58" r="4.5" fill="#38BDF8"/>
+    <rect x="194" y="51" width="58" height="5" rx="2.5" fill="#E2E8F0"/>
+    <rect x="194" y="61" width="38" height="4" rx="2" fill="#64748B"/>
+
+    <rect x="166" y="94" width="102" height="40" rx="9" fill="#172033" stroke="#34D399" stroke-opacity="0.55"/>
+    <circle cx="182" cy="114" r="4.5" fill="#34D399"/>
+    <rect x="194" y="107" width="60" height="5" rx="2.5" fill="#E2E8F0"/>
+    <rect x="194" y="117" width="44" height="4" rx="2" fill="#64748B"/>
+
+    <rect x="166" y="150" width="102" height="40" rx="9" fill="#172033" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <circle cx="182" cy="170" r="4.5" fill="#F59E0B"/>
+    <rect x="194" y="163" width="54" height="5" rx="2.5" fill="#CBD5E1"/>
+    <rect x="194" y="173" width="32" height="4" rx="2" fill="#64748B"/>
+
+    <!-- Edges Col 2 -> Col 3 -->
+    <path d="M 268 114 H 294" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.6"/>
+    <path d="M 268 114 H 282 V 70 H 294" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.4" fill="none"/>
+    <path d="M 268 114 H 282 V 158 H 294" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="1.4" fill="none"/>
+
+    <!-- Col 3: Worker Steps -->
+    <rect x="294" y="54" width="84" height="32" rx="8" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.5"/>
+    <rect x="306" y="67" width="56" height="5" rx="2.5" fill="#C7D2FE"/>
+
+    <rect x="294" y="98" width="84" height="32" rx="8" fill="#064E3B" fill-opacity="0.55" stroke="#34D399" stroke-opacity="0.55"/>
+    <rect x="306" y="111" width="60" height="5" rx="2.5" fill="#A7F3D0"/>
+
+    <rect x="294" y="142" width="84" height="32" rx="8" fill="#1E293B" stroke="#64748B" stroke-opacity="0.45"/>
+    <rect x="306" y="155" width="48" height="5" rx="2.5" fill="#94A3B8"/>
+  </g>
+</svg>
