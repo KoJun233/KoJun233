@@ -34,7 +34,7 @@ Hi, I'm **KoJun** — a full-stack engineer and AI tinkerer obsessed with **turn
       <p>Full-canvas 3-tier task topology for Orca: all Bots on the left, in-place multi-chain task expansion, vertically grouped Worker steps, compact Q&amp;A decision pills, cross-bot collaboration arcs, and composite multi-facet filtering — <b>100% local, zero network calls</b>.</p>
       <p>
         <a href="https://onorca.dev/plugins/KoJun233/orca-bot-task-graph"><img src="https://img.shields.io/badge/Orca-Plugin_Store-5C4BCB?style=flat-square" alt="Orca Plugin Store" /></a>
-        <a href="https://github.com/KoJun233/orca-bot-task-graph/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/Release-v1.2.0-2563EB?style=flat-square" alt="v1.0.0" /></a>
+        <a href="https://github.com/KoJun233/orca-bot-task-graph/releases/tag/v1.2.1"><img src="https://img.shields.io/badge/Release-v1.2.1-2563EB?style=flat-square" alt="v1.0.0" /></a>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/License-MIT-22C55E?style=flat-square" alt="MIT License" />
       </p>
